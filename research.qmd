@@ -27,7 +27,7 @@ Biological networks describe relationships among components such as brain region
 <div class="project-links">
   <a href="https://doi.org/10.1214/26-AOAS2140" target="_blank" rel="noopener">BSNMani paper ↗</a>
   <a href="https://github.com/codingpoppy/BSNMani" target="_blank" rel="noopener">BSNMani GitHub ↗</a>
-  <a href="https://www.medrxiv.org/content/10.1101/2025.08.09.25333297v3" target="_blank" rel="noopener">SPIN preprint ↗</a>
+  <a href="https://www.cell.com/cell-genomics/fulltext/S2666-979X%2826%2900282-X" target="_blank" rel="noopener">SPIN paper ↗</a>
   <a href="https://github.com/lanagarmire/SPIN" target="_blank" rel="noopener">SPIN software ↗</a>
 </div>
 <figure class="research-figure">

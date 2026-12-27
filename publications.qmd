@@ -18,11 +18,11 @@ For my full publication record, please see [Google Scholar](https://scholar.goog
 :::
 
 ::: {.publication}
-### [Population-Scale Integration of Spatial Omics Networks for Clinical Prediction and Biological Discovery by SPIN](https://www.medrxiv.org/content/10.1101/2025.08.09.25333297v3) {.unlisted .unnumbered}
+### [Population-Scale Integration of Spatial Omics Networks for Clinical Prediction and Biological Discovery by SPIN](https://www.cell.com/cell-genomics/fulltext/S2666-979X%2826%2900282-X) {.unlisted .unnumbered}
 
 Tong Liu, Euiseong Ko, Yiwen Yang, Haowen Wu, Thatchayut Unjitwattana, Suyuan Wang, Jian Kang, **Yijun Li**†, Lana X. Garmire†.
 
-Accepted, *Cell Genomics*. **2026**. Linked title opens the preprint.
+*Cell Genomics*. **2026**; 6(12):101420.
 
 † Co-corresponding authors.
 :::
@@ -46,7 +46,7 @@ Accepted, *Cell Genomics*. **2026**. Linked title opens the preprint.
 :::
 
 ::: {.publication}
-### CTMap: a probabilistic framework for defining anatomical regions from spatial cell-type organization {.unlisted .unnumbered}
+### CTMap:  probabilistic framework for hierarchical anatomical mapping from spatial cell-type organization {.unlisted .unnumbered}
 
 **Yijun Li**, Jeffrey Moffitt†, Rafael A. Irizarry†.
 
@@ -55,12 +55,12 @@ Accepted, *Cell Genomics*. **2026**. Linked title opens the preprint.
 † Co-corresponding authors.
 :::
 
-## Manuscripts in submission
+## Manuscripts in preparation
 
 ::: {.publication}
 ### BSNMani+: Scalable Bayesian Scalar-on-Network Regression Model via Manifold Learning {.unlisted .unnumbered}
 
 **Yijun Li**, Jian Kang.
 
-**2026**. Manuscript in submission.
+**2026**. Manuscript in preparation.
 :::
