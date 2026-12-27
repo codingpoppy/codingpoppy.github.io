@@ -48,12 +48,12 @@ Anatomical regions organize cellular function, yet their boundaries are often de
 
 An entropy-regularized mixture model discourages domains from collapsing into single-cell-type labels, while a hierarchy of related domains connects broad compartments to finer subregions and localized niches. Applications to gut and brain tissues illustrate how composition-based modeling can recover layered and nuclei-like organization across anatomical scales. By treating anatomy as a quantitative, multiscale property of cellular organization, this work provides a foundation for reproducible region-based analysis and for studying how tissue structure changes across biological conditions.
 
-*Manuscript in submission.*
+*Preprint.*
 
 ```{=html}
 <figure class="research-figure">
-  <a href="assets/ctmap-figure1.png" target="_blank" rel="noopener" aria-label="View the CTMap overview at full size">
-    <img src="assets/ctmap-figure1.png" width="1458" height="1640" loading="lazy" alt="Three-stage CTMap schematic showing local cell-type neighborhoods, regularized composition profiles, and nested anatomical regions.">
+  <a href="assets/ctmap-figure1.svg" target="_blank" rel="noopener" aria-label="View the CTMap overview at full size">
+    <img src="assets/ctmap-figure1.svg" width="960" height="1080" loading="lazy" alt="Three-stage CTMap schematic showing local cell-type neighborhoods, regularized composition profiles, and nested anatomical regions.">
   </a>
   <figcaption>Fig. 1: CTMap (Cell-Type distribution-based Anatomical Map) constructs hierarchical multiscale tissue architecture from spatial cell-type composition profiles.</figcaption>
 </figure>
