@@ -61,6 +61,4 @@ Tong Liu, Euiseong Ko, Yiwen Yang, Haowen Wu, Thatchayut Unjitwattana, Suyuan Wa
 ### BSNMani+: Scalable Bayesian Scalar-on-Network Regression Model via Manifold Learning {.unlisted .unnumbered}
 
 **Yijun Li**, Jian Kang.
-
-**2026**. Manuscript in preparation.
 :::
