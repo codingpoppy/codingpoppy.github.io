@@ -45,15 +45,17 @@ Accepted, *Cell Genomics*. **2026**. Linked title opens the preprint.
 *bioRxiv*. **2026**. Preprint.
 :::
 
-## Manuscripts in submission
-
 ::: {.publication}
 ### CTMap: a probabilistic framework for defining anatomical regions from spatial cell-type organization {.unlisted .unnumbered}
 
-**Yijun Li**, Jeffrey Moffitt, Rafael A. Irizarry.
+**Yijun Li**, Jeffrey Moffitt†, Rafael A. Irizarry†.
 
-**2026**. Manuscript in submission.
+*bioRxiv*. **2026**. Preprint.
+
+† Co-corresponding authors.
 :::
+
+## Manuscripts in submission
 
 ::: {.publication}
 ### BSNMani+: Scalable Bayesian Scalar-on-Network Regression Model via Manifold Learning {.unlisted .unnumbered}
